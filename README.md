@@ -4,7 +4,7 @@ An AI-powered document question-answering assistant built using **Retrieval-Augm
 
 IntelliAssist-AI allows users to upload PDF documents and ask questions about their content. It retrieves relevant information from the uploaded document and uses an LLM to generate clear, context-based answers.
 
-## ✨ Features
+##  Features
 
 - **PDF Upload:** Upload PDF documents for analysis.
 - **Text Extraction:** Extract text from uploaded documents using PyMuPDF.
@@ -15,7 +15,7 @@ IntelliAssist-AI allows users to upload PDF documents and ask questions about th
 - **Conversational Context:** Maintain chat history to support follow-up questions.
 - **Source Context:** View the retrieved document chunks used to generate answers.
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Technology | Purpose |
 |---|---|
@@ -26,7 +26,7 @@ IntelliAssist-AI allows users to upload PDF documents and ask questions about th
 | FAISS | Vector similarity search |
 | Groq API | LLM-based answer generation |
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 IntelliAssist-AI/
@@ -48,7 +48,7 @@ IntelliAssist-AI/
 └── test_vector_store.py
 ```
 
-## ⚙️ Installation and Setup
+##  Installation and Setup
 
 ### 1. Clone the repository
 
@@ -106,7 +106,7 @@ streamlit run app.py
 
 The application will open in your browser.
 
-## 🔄 How It Works
+##  How It Works
 
 1. The user uploads a PDF document.
 2. Text is extracted from the document.
@@ -117,7 +117,7 @@ The application will open in your browser.
 7. Groq generates an answer using the retrieved context.
 8. Chat history helps the assistant understand follow-up questions.
 
-## 🎯 Project Objective
+##  Project Objective
 
 The objective of IntelliAssist-AI is to make information retrieval from lengthy documents easier by combining semantic search with Large Language Models.
 
